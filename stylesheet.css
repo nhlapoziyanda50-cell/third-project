@@ -1,0 +1,22 @@
+
+#lol{
+    color: black;font-style: italic;border-width: 2px;border-radius: 3px;border-color: black;border-style: solid;
+}
+#description{
+    color:black;font-style: italic;border-width: 2px;border-radius: 3px;border-color: black;border-style: solid;
+}
+#write{
+    color: black;font-style: oblique;border-width: 2px;border-radius: 3px;border-color: black;border-style: solid;
+}
+#title{
+    color: lightskyblue;
+}
+#subtitle{
+    color: grey;
+}
+#element{
+    color: black;
+}
+#thing{
+    color: lightblue;
+}
